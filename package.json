@@ -1,0 +1,53 @@
+{
+  "name": "troupe-avatars",
+  "version": "0.1.0",
+  "description": "Named cast of people, animals, and generative effects for UI mocks.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/educlopez/troupe.git"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./assets/*": "./assets/*",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "troupe-avatars-copy-assets": "./scripts/copy-assets.mjs"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "scripts/copy-assets.mjs",
+    "scripts/prepare.mjs"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepare": "node ./scripts/prepare.mjs",
+    "prepublishOnly": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "showcase": "pnpm --filter troupe-showcase dev",
+    "showcase:build": "pnpm --filter troupe-showcase build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.12",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}

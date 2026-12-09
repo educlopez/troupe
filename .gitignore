@@ -1,0 +1,11 @@
+node_modules
+dist
+.pnpm-store
+.vercel
+.DS_Store
+*.tsbuildinfo
+.env
+.env.*
+.tmp
+apps/showcase/.next
+apps/showcase/public/troupe-assets

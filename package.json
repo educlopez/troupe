@@ -11,7 +11,7 @@
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/educlopez/troupe.git"
+    "url": "git+https://github.com/educlopez/troupe.git"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -25,7 +25,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "troupe-avatars-copy-assets": "./scripts/copy-assets.mjs"
+    "troupe-avatars-copy-assets": "scripts/copy-assets.mjs"
   },
   "files": [
     "dist",

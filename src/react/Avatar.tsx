@@ -2,6 +2,7 @@
 
 import type { CSSProperties, ReactElement } from "react";
 import { BotAvatar } from "../engines/bot";
+import { ShaderFace } from "../engines/shader-face";
 import { ShaderAvatar } from "../engines/shader";
 import { FaunaAvatar } from "../engines/fauna";
 import { resolvePhotoSrc } from "../media";
@@ -16,6 +17,8 @@ export type AvatarProps = {
   className?: string;
   style?: CSSProperties;
   alt?: string;
+  /** Overrides the member palette. Shaders and fauna read it. */
+  palette?: readonly string[];
 };
 
 function resolve(
@@ -31,7 +34,7 @@ function resolve(
     seed,
     appearance,
     label: props.alt ?? member?.name ?? seed,
-    palette: member?.palette,
+    palette: props.palette ?? member?.palette,
   };
 }
 
@@ -43,15 +46,28 @@ export function Avatar(props: AvatarProps): ReactElement {
   if (appearance.engine === "shader") {
     return (
       <span className={props.className} style={props.style}>
-        <ShaderAvatar
-          seed={seed}
-          variant={appearance.variant}
-          animated={appearance.animated}
-          size={size}
-          palette={colors}
-          square={props.square}
-          title={label}
-        />
+        {appearance.face ? (
+          <ShaderFace
+            seed={seed}
+            variant={appearance.variant}
+            animated={appearance.animated}
+            size={size}
+            palette={colors}
+            feeling={appearance.feeling}
+            square={props.square}
+            title={label}
+          />
+        ) : (
+          <ShaderAvatar
+            seed={seed}
+            variant={appearance.variant}
+            animated={appearance.animated}
+            size={size}
+            palette={colors}
+            square={props.square}
+            title={label}
+          />
+        )}
       </span>
     );
   }

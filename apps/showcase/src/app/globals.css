@@ -1,37 +1,143 @@
 @import "tailwindcss";
 
-:root {
-  --ink: #f4f1ea;
-  --paper: #0c0c0b;
-  --mist: #1a1b18;
-  --leaf: #d7c4a3;
-  --clay: #e7a15a;
-  --muted: #9c978c;
-  --background: var(--paper);
-  --foreground: var(--ink);
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-ink: var(--ink);
-  --color-paper: var(--paper);
-  --color-mist: var(--mist);
-  --color-leaf: var(--leaf);
-  --color-clay: var(--clay);
-  --color-muted: var(--muted);
-  --font-sans: var(--font-body);
-  --font-display: var(--font-display);
+  --font-sans: var(--font-geist-sans), sans-serif;
+  --font-serif: var(--font-geist-serif-regular), serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --color-brand: var(--brand);
+  --color-smooth-50: var(--smooth-50);
+  --color-smooth-100: var(--smooth-100);
+  --color-smooth-200: var(--smooth-200);
+  --color-smooth-300: var(--smooth-300);
+  --color-smooth-900: var(--smooth-900);
+  --color-smooth-1000: var(--smooth-1000);
+  --color-background: var(--smooth-50);
+  --color-foreground: var(--fg);
+  --color-muted-foreground: var(--text-secondary);
+  --color-border: var(--border);
+  --color-card: var(--smooth-100);
+  --radius-xs: 0.25rem;
+  --radius-lg: 0.625rem;
+  --radius-2xl: 1rem;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.5;
+  --text-ui: 0.9375rem;
+  --text-ui--line-height: 1.5;
+  --text-lead: 1.0625rem;
+  --text-lead--line-height: 1.6;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
 }
 
-body {
-  background: var(--paper);
-  color: var(--foreground);
-  font-family: var(--font-body), system-ui, sans-serif;
-  min-height: 100vh;
+:root {
+  --brand: oklch(0.725 0.257 44.5);
+  --bg: oklch(0.985 0 0);
+  --fg: oklch(0.269 0 0);
+  --smooth-50: oklch(0.985 0 0);
+  --smooth-100: oklch(0.97 0 0);
+  --smooth-200: oklch(0.946 0 0);
+  --smooth-300: oklch(0.922 0 0);
+  --smooth-900: color-mix(in oklab, var(--fg) 60%, transparent);
+  --smooth-1000: var(--fg);
+  --text-secondary: color-mix(in oklab, var(--fg) 70%, transparent);
+  --border: color-mix(in oklab, var(--fg) 8%, transparent);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: oklch(0.191 0 0);
+    --fg: oklch(0.946 0 0);
+    --smooth-50: oklch(0.191 0 0);
+    --smooth-100: oklch(0.218 0 0);
+    --smooth-200: oklch(0.244 0 0);
+    --smooth-300: oklch(0.269 0 0);
+    --smooth-900: color-mix(in oklab, var(--fg) 60%, transparent);
+    --smooth-1000: var(--fg);
+    --text-secondary: color-mix(in oklab, var(--fg) 70%, transparent);
+    --border: color-mix(in oklab, var(--fg) 10%, transparent);
+    color-scheme: dark;
+  }
+}
+
+@layer base {
+  body {
+    background: var(--smooth-50);
+    color: var(--text-secondary);
+    font-family: var(--font-geist-sans), sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-geist-serif-regular), serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    color: var(--fg);
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a,
+  button {
+    transition-property: color, background-color, border-color, box-shadow;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
 }
 
 ::selection {
-  background: color-mix(in oklab, var(--leaf) 45%, transparent);
-  color: var(--paper);
+  background: color-mix(in oklab, var(--brand) 28%, transparent);
+  color: var(--fg);
+}
+
+@keyframes troupe-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -14px;
+  }
+}
+
+.troupe-float {
+  animation: troupe-float var(--float-duration, 9s) ease-in-out infinite;
+  animation-delay: var(--float-delay, 0s);
+}
+
+.troupe-float.is-held {
+  animation-play-state: paused;
+  opacity: 1;
+  filter: none;
+}
+
+.troupe-far {
+  z-index: 0;
+  opacity: 0.42;
+  filter: blur(1.6px);
+}
+
+.troupe-mid {
+  z-index: 1;
+  opacity: 0.78;
+  filter: blur(0.4px);
+}
+
+.troupe-near {
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .troupe-float {
+    animation: none;
+  }
 }

@@ -11,7 +11,7 @@ export const people = {
     species: "human",
     role: "Product designer",
     traits: ["wavy-hair", "gold-hoops", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("maya-solis.png") },
+    appearance: { engine: "photo", src: peoplePhoto("maya-solis.webp") },
   },
   hanaPark: {
     id: "hana-park",
@@ -22,7 +22,7 @@ export const people = {
     species: "human",
     role: "Researcher",
     traits: ["long-hair", "silk-shirt", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("hana-park.png") },
+    appearance: { engine: "photo", src: peoplePhoto("hana-park.webp") },
   },
   zaraNdiaye: {
     id: "zara-ndiaye",
@@ -33,7 +33,7 @@ export const people = {
     species: "human",
     role: "Marketing",
     traits: ["braids", "gold-hoops", "city"],
-    appearance: { engine: "photo", src: peoplePhoto("zara-ndiaye.png") },
+    appearance: { engine: "photo", src: peoplePhoto("zara-ndiaye.webp") },
   },
   lucaMoretti: {
     id: "luca-moretti",
@@ -44,7 +44,7 @@ export const people = {
     species: "human",
     role: "Support lead",
     traits: ["stubble", "henley", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("luca-moretti.png") },
+    appearance: { engine: "photo", src: peoplePhoto("luca-moretti.webp") },
   },
   junPark: {
     id: "jun-park",
@@ -55,7 +55,7 @@ export const people = {
     species: "human",
     role: "Data",
     traits: ["neat", "office", "clean-shaven"],
-    appearance: { engine: "photo", src: peoplePhoto("jun-park.png") },
+    appearance: { engine: "photo", src: peoplePhoto("jun-park.webp") },
   },
   marcusHale: {
     id: "marcus-hale",
@@ -66,7 +66,7 @@ export const people = {
     species: "human",
     role: "Founder",
     traits: ["beard", "fade", "park"],
-    appearance: { engine: "photo", src: peoplePhoto("marcus-hale.png") },
+    appearance: { engine: "photo", src: peoplePhoto("marcus-hale.webp") },
   },
   meeraKapoor: {
     id: "meera-kapoor",
@@ -77,7 +77,7 @@ export const people = {
     species: "human",
     role: "Counsel",
     traits: ["glasses", "salt-and-pepper", "bookstore"],
-    appearance: { engine: "photo", src: peoplePhoto("meera-kapoor.png") },
+    appearance: { engine: "photo", src: peoplePhoto("meera-kapoor.webp") },
   },
   nielsHolm: {
     id: "niels-holm",
@@ -88,7 +88,7 @@ export const people = {
     species: "human",
     role: "Advisor",
     traits: ["silver-hair", "stubble", "kitchen"],
-    appearance: { engine: "photo", src: peoplePhoto("niels-holm.png") },
+    appearance: { engine: "photo", src: peoplePhoto("niels-holm.webp") },
   },
   leilaHassan: {
     id: "leila-hassan",
@@ -99,7 +99,7 @@ export const people = {
     species: "human",
     role: "Researcher",
     traits: ["hijab", "turtleneck", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("leila-hassan.png") },
+    appearance: { engine: "photo", src: peoplePhoto("leila-hassan.webp") },
   },
   diegoRamos: {
     id: "diego-ramos",
@@ -110,7 +110,7 @@ export const people = {
     species: "human",
     role: "Intern",
     traits: ["curly-hair", "denim", "rooftop"],
-    appearance: { engine: "photo", src: peoplePhoto("diego-ramos.png") },
+    appearance: { engine: "photo", src: peoplePhoto("diego-ramos.webp") },
   },
   inesMoreau: {
     id: "ines-moreau",
@@ -121,7 +121,7 @@ export const people = {
     species: "human",
     role: "Ops",
     traits: ["blonde", "freckles", "studio"],
-    appearance: { engine: "photo", src: peoplePhoto("ines-moreau.png") },
+    appearance: { engine: "photo", src: peoplePhoto("ines-moreau.webp") },
   },
   arjunMehta: {
     id: "arjun-mehta",
@@ -132,7 +132,7 @@ export const people = {
     species: "human",
     role: "PM",
     traits: ["beard", "overcoat", "overcast-street"],
-    appearance: { engine: "photo", src: peoplePhoto("arjun-mehta.png") },
+    appearance: { engine: "photo", src: peoplePhoto("arjun-mehta.webp") },
   },
   camilaDuarte: {
     id: "camila-duarte",
@@ -143,7 +143,7 @@ export const people = {
     species: "human",
     role: "Marketing",
     traits: ["long-hair", "hoodie", "park"],
-    appearance: { engine: "photo", src: peoplePhoto("camila-duarte.png") },
+    appearance: { engine: "photo", src: peoplePhoto("camila-duarte.webp") },
   },
   sashaKim: {
     id: "sasha-kim",
@@ -154,7 +154,7 @@ export const people = {
     species: "human",
     role: "Staff engineer",
     traits: ["undercut", "glasses", "office"],
-    appearance: { engine: "photo", src: peoplePhoto("sasha-kim.png") },
+    appearance: { engine: "photo", src: peoplePhoto("sasha-kim.webp") },
   },
   freyaLund: {
     id: "freya-lund",
@@ -165,7 +165,7 @@ export const people = {
     species: "human",
     role: "Product designer",
     traits: ["ash-blonde", "long-hair", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("freya-lund.png") },
+    appearance: { engine: "photo", src: peoplePhoto("freya-lund.webp") },
   },
   saoirseFlynn: {
     id: "saoirse-flynn",
@@ -176,7 +176,7 @@ export const people = {
     species: "human",
     role: "Marketing",
     traits: ["ginger", "freckles", "rooftop"],
-    appearance: { engine: "photo", src: peoplePhoto("saoirse-flynn.png") },
+    appearance: { engine: "photo", src: peoplePhoto("saoirse-flynn.webp") },
   },
   rowanObrien: {
     id: "rowan-obrien",
@@ -187,7 +187,7 @@ export const people = {
     species: "human",
     role: "Support lead",
     traits: ["red-hair", "beard", "freckles", "city"],
-    appearance: { engine: "photo", src: peoplePhoto("rowan-obrien.png") },
+    appearance: { engine: "photo", src: peoplePhoto("rowan-obrien.webp") },
   },
   erikLindqvist: {
     id: "erik-lindqvist",
@@ -198,7 +198,7 @@ export const people = {
     species: "human",
     role: "Sales",
     traits: ["sandy-blonde", "stubble", "office"],
-    appearance: { engine: "photo", src: peoplePhoto("erik-lindqvist.png") },
+    appearance: { engine: "photo", src: peoplePhoto("erik-lindqvist.webp") },
   },
   chloeBennett: {
     id: "chloe-bennett",
@@ -209,7 +209,7 @@ export const people = {
     species: "human",
     role: "Intern",
     traits: ["strawberry-blonde", "freckles", "park"],
-    appearance: { engine: "photo", src: peoplePhoto("chloe-bennett.png") },
+    appearance: { engine: "photo", src: peoplePhoto("chloe-bennett.webp") },
   },
   islaReid: {
     id: "isla-reid",
@@ -220,7 +220,7 @@ export const people = {
     species: "human",
     role: "Ops",
     traits: ["auburn", "wavy-hair", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("isla-reid.png") },
+    appearance: { engine: "photo", src: peoplePhoto("isla-reid.webp") },
   },
   larsBergman: {
     id: "lars-bergman",
@@ -231,7 +231,7 @@ export const people = {
     species: "human",
     role: "Data",
     traits: ["golden-blonde", "clean-shaven", "kitchen"],
-    appearance: { engine: "photo", src: peoplePhoto("lars-bergman.png") },
+    appearance: { engine: "photo", src: peoplePhoto("lars-bergman.webp") },
   },
   morganReed: {
     id: "morgan-reed",
@@ -242,7 +242,7 @@ export const people = {
     species: "human",
     role: "Researcher",
     traits: ["copper-auburn", "undercut", "glasses", "bookstore"],
-    appearance: { engine: "photo", src: peoplePhoto("morgan-reed.png") },
+    appearance: { engine: "photo", src: peoplePhoto("morgan-reed.webp") },
   },
   aminaOsei: {
     id: "amina-osei",
@@ -253,7 +253,7 @@ export const people = {
     species: "human",
     role: "Ops",
     traits: ["natural-curls", "kitchen"],
-    appearance: { engine: "photo", src: peoplePhoto("amina-osei.png") },
+    appearance: { engine: "photo", src: peoplePhoto("amina-osei.webp") },
   },
   malikJohnson: {
     id: "malik-johnson",
@@ -264,7 +264,7 @@ export const people = {
     species: "human",
     role: "PM",
     traits: ["fade", "bookstore"],
-    appearance: { engine: "photo", src: peoplePhoto("malik-johnson.png") },
+    appearance: { engine: "photo", src: peoplePhoto("malik-johnson.webp") },
   },
   yukiTanaka: {
     id: "yuki-tanaka",
@@ -275,7 +275,7 @@ export const people = {
     species: "human",
     role: "Advisor",
     traits: ["glasses", "silver-strands", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("yuki-tanaka.png") },
+    appearance: { engine: "photo", src: peoplePhoto("yuki-tanaka.webp") },
   },
   helenFrost: {
     id: "helen-frost",
@@ -286,7 +286,7 @@ export const people = {
     species: "human",
     role: "Counsel",
     traits: ["platinum-blonde", "bob", "studio"],
-    appearance: { engine: "photo", src: peoplePhoto("helen-frost.png") },
+    appearance: { engine: "photo", src: peoplePhoto("helen-frost.webp") },
   },
   bridgetCairns: {
     id: "bridget-cairns",
@@ -297,7 +297,7 @@ export const people = {
     species: "human",
     role: "Founder",
     traits: ["copper-red", "freckles", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("bridget-cairns.png") },
+    appearance: { engine: "photo", src: peoplePhoto("bridget-cairns.webp") },
   },
   omarKhalil: {
     id: "omar-khalil",
@@ -308,7 +308,7 @@ export const people = {
     species: "human",
     role: "Sales",
     traits: ["beard", "blazer", "office"],
-    appearance: { engine: "photo", src: peoplePhoto("omar-khalil.png") },
+    appearance: { engine: "photo", src: peoplePhoto("omar-khalil.webp") },
   },
   sofiaReyes: {
     id: "sofia-reyes",
@@ -319,7 +319,7 @@ export const people = {
     species: "human",
     role: "Marketing",
     traits: ["chestnut", "ponytail", "overcast-street"],
-    appearance: { engine: "photo", src: peoplePhoto("sofia-reyes.png") },
+    appearance: { engine: "photo", src: peoplePhoto("sofia-reyes.webp") },
   },
   kaiThompson: {
     id: "kai-thompson",
@@ -330,7 +330,7 @@ export const people = {
     species: "human",
     role: "Support lead",
     traits: ["long-hair", "stubble", "park"],
-    appearance: { engine: "photo", src: peoplePhoto("kai-thompson.png") },
+    appearance: { engine: "photo", src: peoplePhoto("kai-thompson.webp") },
   },
   ananyaSharma: {
     id: "ananya-sharma",
@@ -341,7 +341,7 @@ export const people = {
     species: "human",
     role: "Intern",
     traits: ["nose-stud", "long-hair", "rooftop"],
-    appearance: { engine: "photo", src: peoplePhoto("ananya-sharma.png") },
+    appearance: { engine: "photo", src: peoplePhoto("ananya-sharma.webp") },
   },
   hiroSato: {
     id: "hiro-sato",
@@ -352,7 +352,7 @@ export const people = {
     species: "human",
     role: "Advisor",
     traits: ["salt-and-pepper", "stubble", "kitchen"],
-    appearance: { engine: "photo", src: peoplePhoto("hiro-sato.png") },
+    appearance: { engine: "photo", src: peoplePhoto("hiro-sato.webp") },
   },
   theoMiller: {
     id: "theo-miller",
@@ -363,7 +363,7 @@ export const people = {
     species: "human",
     role: "Product designer",
     traits: ["brunette", "wavy-hair", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("theo-miller.png") },
+    appearance: { engine: "photo", src: peoplePhoto("theo-miller.webp") },
   },
   niaBrooks: {
     id: "nia-brooks",
@@ -374,7 +374,7 @@ export const people = {
     species: "human",
     role: "Marketing",
     traits: ["twists", "gold-hoops", "office"],
-    appearance: { engine: "photo", src: peoplePhoto("nia-brooks.png") },
+    appearance: { engine: "photo", src: peoplePhoto("nia-brooks.webp") },
   },
   eliseCarter: {
     id: "elise-carter",
@@ -385,7 +385,7 @@ export const people = {
     species: "human",
     role: "PM",
     traits: ["chestnut", "freckles", "city"],
-    appearance: { engine: "photo", src: peoplePhoto("elise-carter.png") },
+    appearance: { engine: "photo", src: peoplePhoto("elise-carter.webp") },
   },
   jordanWells: {
     id: "jordan-wells",
@@ -396,7 +396,7 @@ export const people = {
     species: "human",
     role: "Staff engineer",
     traits: ["afro", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("jordan-wells.png") },
+    appearance: { engine: "photo", src: peoplePhoto("jordan-wells.webp") },
   },
   grahamPrice: {
     id: "graham-price",
@@ -407,7 +407,7 @@ export const people = {
     species: "human",
     role: "Counsel",
     traits: ["steel-gray", "glasses", "bookstore"],
-    appearance: { engine: "photo", src: peoplePhoto("graham-price.png") },
+    appearance: { engine: "photo", src: peoplePhoto("graham-price.webp") },
   },
   linhNguyen: {
     id: "linh-nguyen",
@@ -418,7 +418,7 @@ export const people = {
     species: "human",
     role: "Researcher",
     traits: ["wavy-hair", "park"],
-    appearance: { engine: "photo", src: peoplePhoto("linh-nguyen.png") },
+    appearance: { engine: "photo", src: peoplePhoto("linh-nguyen.webp") },
   },
   miguelSantos: {
     id: "miguel-santos",
@@ -429,7 +429,7 @@ export const people = {
     species: "human",
     role: "Intern",
     traits: ["denim", "city"],
-    appearance: { engine: "photo", src: peoplePhoto("miguel-santos.png") },
+    appearance: { engine: "photo", src: peoplePhoto("miguel-santos.webp") },
   },
   amaraCole: {
     id: "amara-cole",
@@ -440,7 +440,7 @@ export const people = {
     species: "human",
     role: "Product designer",
     traits: ["curly-afro", "gold-hoops", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("amara-cole.png") },
+    appearance: { engine: "photo", src: peoplePhoto("amara-cole.webp") },
   },
   ezraCohen: {
     id: "ezra-cohen",
@@ -451,7 +451,7 @@ export const people = {
     species: "human",
     role: "Founder",
     traits: ["curly-hair", "beard", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("ezra-cohen.png") },
+    appearance: { engine: "photo", src: peoplePhoto("ezra-cohen.webp") },
   },
   rosaMendez: {
     id: "rosa-mendez",
@@ -462,7 +462,7 @@ export const people = {
     species: "human",
     role: "Advisor",
     traits: ["silver-streaked", "kitchen"],
-    appearance: { engine: "photo", src: peoplePhoto("rosa-mendez.png") },
+    appearance: { engine: "photo", src: peoplePhoto("rosa-mendez.webp") },
   },
   renOkada: {
     id: "ren-okada",
@@ -473,7 +473,7 @@ export const people = {
     species: "human",
     role: "Staff engineer",
     traits: ["mullet", "rooftop"],
-    appearance: { engine: "photo", src: peoplePhoto("ren-okada.png") },
+    appearance: { engine: "photo", src: peoplePhoto("ren-okada.webp") },
   },
   connorHayes: {
     id: "connor-hayes",
@@ -484,7 +484,7 @@ export const people = {
     species: "human",
     role: "Sales",
     traits: ["auburn-red", "freckles", "office"],
-    appearance: { engine: "photo", src: peoplePhoto("connor-hayes.png") },
+    appearance: { engine: "photo", src: peoplePhoto("connor-hayes.webp") },
   },
   fatimaRahman: {
     id: "fatima-rahman",
@@ -495,7 +495,7 @@ export const people = {
     species: "human",
     role: "Researcher",
     traits: ["hijab", "bookstore"],
-    appearance: { engine: "photo", src: peoplePhoto("fatima-rahman.png") },
+    appearance: { engine: "photo", src: peoplePhoto("fatima-rahman.webp") },
   },
   derrickHayes: {
     id: "derrick-hayes",
@@ -506,7 +506,7 @@ export const people = {
     species: "human",
     role: "Support lead",
     traits: ["salt-and-pepper", "beard", "overcast-street"],
-    appearance: { engine: "photo", src: peoplePhoto("derrick-hayes.png") },
+    appearance: { engine: "photo", src: peoplePhoto("derrick-hayes.webp") },
   },
   noraBlake: {
     id: "nora-blake",
@@ -517,7 +517,7 @@ export const people = {
     species: "human",
     role: "Ops",
     traits: ["chestnut", "bob", "studio"],
-    appearance: { engine: "photo", src: peoplePhoto("nora-blake.png") },
+    appearance: { engine: "photo", src: peoplePhoto("nora-blake.webp") },
   },
   tashaGreene: {
     id: "tasha-greene",
@@ -528,7 +528,7 @@ export const people = {
     species: "human",
     role: "Marketing",
     traits: ["blonde-braids", "gold-hoops", "loft"],
-    appearance: { engine: "photo", src: peoplePhoto("tasha-greene.png") },
+    appearance: { engine: "photo", src: peoplePhoto("tasha-greene.webp") },
   },
   noahPetrov: {
     id: "noah-petrov",
@@ -539,7 +539,7 @@ export const people = {
     species: "human",
     role: "Intern",
     traits: ["glasses", "hoodie", "park"],
-    appearance: { engine: "photo", src: peoplePhoto("noah-petrov.png") },
+    appearance: { engine: "photo", src: peoplePhoto("noah-petrov.webp") },
   },
   valeriaCruz: {
     id: "valeria-cruz",
@@ -550,6 +550,6 @@ export const people = {
     species: "human",
     role: "PM",
     traits: ["pixie", "cafe"],
-    appearance: { engine: "photo", src: peoplePhoto("valeria-cruz.png") },
+    appearance: { engine: "photo", src: peoplePhoto("valeria-cruz.webp") },
   },
 } as const satisfies Record<string, TroupeMember>;

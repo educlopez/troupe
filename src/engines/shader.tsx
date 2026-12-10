@@ -210,7 +210,7 @@ function programFor(variant: ShaderVariant): WebGLProgram | null {
   return program;
 }
 
-function renderFrame(
+export function paintShader(
   variant: ShaderVariant,
   px: number,
   phase: number,
@@ -278,7 +278,7 @@ export function ShaderAvatar({
 
     const draw = (time: number) => {
       const t = moving ? phase + time / 1000 : phase;
-      renderFrame(variant, px, phase, t, colors, view);
+      paintShader(variant, px, phase, t, colors, view);
     };
     draw(0);
     if (!moving) return;

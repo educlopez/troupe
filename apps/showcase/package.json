@@ -11,6 +11,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "geist": "1.9.2",
+    "motion": "^15.0.2",
     "next": "^15.5.7",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",

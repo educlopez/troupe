@@ -412,7 +412,7 @@ function lit(gpu: Gpu, view: View): { light: [number, number, number]; gaze: [nu
   return { light: apply(-0.42, -0.72, 0.55), gaze: apply(0, 0, 1) };
 }
 
-function drawEyes(
+export function paintBotEyes(
   ctx: CanvasRenderingContext2D,
   volume: VolumeLike,
   view: View,
@@ -509,7 +509,7 @@ function finish(id: string, glaze: boolean): CanvasMaterial {
       ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.clearRect(0, 0, pixels, pixels);
       ctx.drawImage(glCanvas, 0, 0);
-      if (volume) drawEyes(ctx, volume, view, look, pixels / (2 * radius), cx, cy, pixels);
+      if (volume) paintBotEyes(ctx, volume, view, look, pixels / (2 * radius), cx, cy, pixels);
       return { canvas: outCanvas, x: 0, y: 0, size: pixels, cx, cy, radius };
     },
   };

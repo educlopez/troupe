@@ -1,7 +1,8 @@
 "use client";
 
 import type { CSSProperties, ReactElement } from "react";
-import { EffectAvatar } from "../engines/effect";
+import { BotAvatar } from "../engines/bot";
+import { ShaderAvatar } from "../engines/shader";
 import { FaunaAvatar } from "../engines/fauna";
 import { resolvePhotoSrc } from "../media";
 import { DEFAULT_PALETTE, type Appearance, type TroupeMember } from "../types";
@@ -39,15 +40,34 @@ export function Avatar(props: AvatarProps): ReactElement {
   const size = props.size ?? 40;
   const colors = palette ?? DEFAULT_PALETTE;
 
-  if (appearance.engine === "effect") {
+  if (appearance.engine === "shader") {
     return (
       <span className={props.className} style={props.style}>
-        <EffectAvatar
+        <ShaderAvatar
           seed={seed}
           variant={appearance.variant}
+          animated={appearance.animated}
           size={size}
           palette={colors}
           square={props.square}
+          title={label}
+        />
+      </span>
+    );
+  }
+
+  if (appearance.engine === "bot") {
+    return (
+      <span className={props.className} style={props.style}>
+        <BotAvatar
+          seed={seed}
+          body={appearance.body}
+          material={appearance.material}
+          feeling={appearance.feeling}
+          animated={appearance.animated}
+          color={appearance.color}
+          followPointer={appearance.followPointer}
+          size={size}
           title={label}
         />
       </span>

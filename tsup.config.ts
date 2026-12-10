@@ -8,4 +8,5 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   external: ["react", "react/jsx-runtime"],
+  banner: { js: '"use client";' },
 });

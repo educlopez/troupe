@@ -1,8 +1,8 @@
 # troupe-avatars
 
-Named cast for UI mocks: people, animals, and generative effects. Every member has a name, gender, species, role, and traits, so lists, comments, and empty states stay consistent.
+Named cast for UI mocks: people, animals, shaders, and bots. Every member has a name, gender, species, role, and traits, so lists, comments, and empty states stay consistent.
 
-The npm package is `troupe-avatars`. Photos live in the package. Effects are SVG drawn in the client from a seed, with no external avatar API.
+The npm package is `troupe-avatars`. Photos ship inside it. Shaders are drawn on a canvas from a seed, with no external avatar service.
 
 ## Cast
 
@@ -10,14 +10,15 @@ The npm package is `troupe-avatars`. Photos live in the package. Effects are SVG
 | --- | --- |
 | People | 50 photographic portraits |
 | Animals | 18 photographs, three each of dog, cat, horse, chameleon, fish, and bird |
-| Effects | Seven owned SVG variants: `bloom`, `horizon`, `orbit`, `poster`, `tessera`, `cut`, `dither` |
+| Shaders | Six canvas variants: `mesh`, `dither`, `grain`, `warp`, `swirl`, `waves`. Each can be still or live. |
+| Bots | Ten object-like faces. Twelve feelings: most move the body, and thinking, sleep, confusion and error turn it into another shape. Clay and glaze are ours. Still in a list. |
 
 A geometric `fauna` engine is still in the package for simple animal marks. The default animal cast is the photographs.
 
 ## Install
 
 ```bash
-pnpm add troupe-avatars
+npm install troupe-avatars
 ```
 
 Photo members need their PNGs on a public URL. Copy them into the app once:
@@ -46,10 +47,11 @@ export default nextConfig;
 
 ```tsx
 "use client";
-import { Avatar, people, pick, effectStyles } from "troupe-avatars";
+import { Avatar, people, pick, shaderStyles } from "troupe-avatars";
 
 <Avatar member={people.mayaSolis} size={40} />
-<Avatar seed={user.id} appearance={effectStyles.dither} />
+<Avatar seed={user.id} appearance={shaderStyles.mesh} />
+<Avatar seed={user.id} appearance={{ ...shaderStyles.dither, animated: true }} />
 <Avatar member={pick(user.id, { kind: "animal", species: "dog" })} />
 ```
 

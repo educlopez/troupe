@@ -1,6 +1,6 @@
 # Troupe gallery
 
-Public Next.js gallery for the `troupe-avatars` cast: people, animals, and generative effects.
+Public Next.js gallery for the `troupe-avatars` cast: people, animals, and seed-based shaders.
 
 ```bash
 # from the repo root

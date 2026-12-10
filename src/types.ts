@@ -1,15 +1,36 @@
 export type Gender = "female" | "male" | "nonbinary" | "unspecified";
 
-export type Kind = "person" | "animal" | "effect";
+export type Kind = "person" | "animal" | "effect" | "bot";
 
-export type EffectVariant =
-  | "bloom"
-  | "horizon"
-  | "orbit"
-  | "poster"
-  | "tessera"
-  | "cut"
-  | "dither";
+export type ShaderVariant = "mesh" | "dither" | "grain" | "warp" | "swirl" | "waves";
+
+export type BotVariant =
+  | "pebble"
+  | "bell"
+  | "lantern"
+  | "flask"
+  | "cloud"
+  | "acorn"
+  | "pear"
+  | "shell"
+  | "mushroom"
+  | "rocket";
+
+export type BotMaterialName = "flat" | "clay" | "glaze" | "fluffy" | "glass";
+
+export type BotFeeling =
+  | "idle"
+  | "listening"
+  | "thinking"
+  | "working"
+  | "happy"
+  | "done"
+  | "angry"
+  | "surprised"
+  | "sleepy"
+  | "curious"
+  | "confused"
+  | "error";
 
 export type FaunaSpecies =
   | "cat"
@@ -21,9 +42,22 @@ export type FaunaSpecies =
   | "bear"
   | "frog";
 
-export type EffectAppearance = {
-  engine: "effect";
-  variant: EffectVariant;
+export type ShaderAppearance = {
+  engine: "shader";
+  variant: ShaderVariant;
+  /** Frozen on the seed when false. Motion is off when the user prefers reduced motion. */
+  animated?: boolean;
+};
+
+export type BotAppearance = {
+  engine: "bot";
+  body: BotVariant;
+  material?: BotMaterialName;
+  feeling?: BotFeeling;
+  /** One fixed pose when false. Motion follows the system reduced-motion setting. */
+  animated?: boolean;
+  color?: string;
+  followPointer?: boolean;
 };
 
 export type FaunaAppearance = {
@@ -40,7 +74,7 @@ export type PhotoAppearance = {
   src: string;
 };
 
-export type Appearance = EffectAppearance | FaunaAppearance | PhotoAppearance;
+export type Appearance = ShaderAppearance | BotAppearance | FaunaAppearance | PhotoAppearance;
 
 export type TroupeMember = {
   id: string;

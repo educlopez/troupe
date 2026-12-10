@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { get, memberSrc, pick, query } from "./query";
-import { effects, people, troupe } from "./catalog";
+import { bots, effects, people, troupe } from "./catalog";
 import {
   DEFAULT_ASSET_BASE,
   getAssetBase,
@@ -13,10 +13,20 @@ describe("catalog", () => {
     expect(people.mayaSolis.appearance.engine).toBe("photo");
     expect(people.meeraKapoor.traits).toContain("glasses");
     expect(troupe.animals.mapleGolden.appearance.engine).toBe("photo");
-    expect(effects.bloom.appearance).toEqual({
-      engine: "effect",
-      variant: "bloom",
+    expect(effects.mesh.appearance).toEqual({
+      engine: "shader",
+      variant: "mesh",
+      animated: false,
     });
+    expect(bots.pebble.appearance.engine).toBe("bot");
+    if (bots.pebble.appearance.engine === "bot") {
+      expect(bots.pebble.appearance.body).toBe("pebble");
+      expect(bots.pebble.appearance.feeling).toBe("idle");
+      expect(bots.pebble.appearance.material).toBe("clay");
+    }
+    if (bots.flask.appearance.engine === "bot") {
+      expect(bots.flask.appearance.material).toBe("glass");
+    }
     expect(troupe).not.toHaveProperty("illustrations");
   });
 });

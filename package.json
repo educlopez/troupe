@@ -1,7 +1,11 @@
 {
   "name": "troupe-avatars",
   "version": "0.1.0",
-  "description": "Named cast of people, animals, and generative effects for UI mocks.",
+  "description": "Named cast of people, animals, and seed-based shaders for UI mocks.",
+  "homepage": "https://troupe.educalvolopez.com",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "license": "MIT",
   "sideEffects": false,
@@ -49,5 +53,8 @@
     "tsup": "^8.5.0",
     "typescript": "^5.9.2",
     "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "open-bot-avatar": "0.5.2"
   }
 }

@@ -25,7 +25,8 @@ Procedural SVG in this package — **no external avatar APIs**.
 
 | Engine | Variants | Notes |
 | --- | --- | --- |
-| `effect` | `bloom` `horizon` `orbit` `poster` `tessera` `cut` `dither` | Abstract patterns from seed (Bayer dither included) |
+| `shader` | `mesh` `dither` `grain` `warp` `swirl` `waves` | Original canvas shaders. Still or animated from a seed. Not the Paper Shaders package. |
+| `bot` | `pebble` `bell` `lantern` `flask` `cloud` `acorn` `pear` `shell` `mushroom` `rocket` | Our silhouettes, feelings and the clay and glaze finishes. Volume, gaze, fluffy and glass come from [open-bot-avatar](https://github.com/DominikScholz/open-bot-avatar) (MIT). Not their example cast, and not their thinking dots or alarm mark. |
 | `fauna` | cat, dog, fox, … | Animal SVG mascots |
 
 Inspired by the *idea* of generative avatars (seed → stable image), with Troupe-owned look and names.

@@ -14,9 +14,9 @@ const body = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Troupe — avatar cast",
+  title: "Troupe — a named cast",
   description:
-    "Browse the troupe-avatars cast: people, animals, and generative effects.",
+    "People, animals, and seed-based shaders for product UI. Still in a list, live when you ask.",
 };
 
 export default function RootLayout({

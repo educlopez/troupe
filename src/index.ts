@@ -1,14 +1,18 @@
 export { Avatar, type AvatarProps } from "./react/Avatar";
 export {
   animals,
-  EFFECT_VARIANTS,
+  BOT_VARIANTS,
+  bots,
+  botStyles,
+  SHADER_VARIANTS,
   cast,
   effects,
-  effectStyles,
+  shaderStyles,
   people,
   troupe,
 } from "./catalog";
-export { EffectAvatar } from "./engines/effect";
+export { BotAvatar } from "./engines/bot";
+export { ShaderAvatar } from "./engines/shader";
 export { FaunaAvatar } from "./engines/fauna";
 export { hashCode, pickFrom, pickIndex } from "./hash";
 export {
@@ -23,8 +27,12 @@ export { get, memberSrc, pick, query, type Query } from "./query";
 export {
   DEFAULT_PALETTE,
   type Appearance,
-  type EffectAppearance,
-  type EffectVariant,
+  type BotAppearance,
+  type BotFeeling,
+  type BotMaterialName,
+  type BotVariant,
+  type ShaderAppearance,
+  type ShaderVariant,
   type FaunaAppearance,
   type FaunaSpecies,
   type Gender,

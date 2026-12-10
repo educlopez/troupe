@@ -33,20 +33,20 @@ describe("catalog", () => {
 
 describe("media", () => {
   it("resolves photo keys under the asset base", () => {
-    expect(people.mayaSolis.appearance.src).toBe("people/maya-solis.png");
+    expect(people.mayaSolis.appearance.src).toBe("people/maya-solis.webp");
     expect(resolvePhotoSrc(people.mayaSolis.appearance.src)).toBe(
-      `${DEFAULT_ASSET_BASE}/people/maya-solis.png`,
+      `${DEFAULT_ASSET_BASE}/people/maya-solis.webp`,
     );
     expect(memberSrc(people.mayaSolis)).toBe(
-      `${DEFAULT_ASSET_BASE}/people/maya-solis.png`,
+      `${DEFAULT_ASSET_BASE}/people/maya-solis.webp`,
     );
   });
 
   it("allows overriding the asset base", () => {
     setAssetBase("https://cdn.example.com/troupe");
     expect(getAssetBase()).toBe("https://cdn.example.com/troupe");
-    expect(resolvePhotoSrc("animals/maple-golden.png")).toBe(
-      "https://cdn.example.com/troupe/animals/maple-golden.png",
+    expect(resolvePhotoSrc("animals/maple-golden.webp")).toBe(
+      "https://cdn.example.com/troupe/animals/maple-golden.webp",
     );
     setAssetBase(DEFAULT_ASSET_BASE);
   });

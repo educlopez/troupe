@@ -11,7 +11,7 @@ export const animals = {
     species: "dog",
     role: "Support mascot",
     traits: ["golden-retriever", "honey-coat", "park"],
-    appearance: { engine: "photo", src: animalPhoto("maple-golden.png") },
+    appearance: { engine: "photo", src: animalPhoto("maple-golden.webp") },
   },
   inkLab: {
     id: "ink-lab",
@@ -22,7 +22,7 @@ export const animals = {
     species: "dog",
     role: "Ops buddy",
     traits: ["black-lab", "shiny-coat", "home"],
-    appearance: { engine: "photo", src: animalPhoto("ink-lab.png") },
+    appearance: { engine: "photo", src: animalPhoto("ink-lab.webp") },
   },
   biscuitCorgi: {
     id: "biscuit-corgi",
@@ -33,7 +33,7 @@ export const animals = {
     species: "dog",
     role: "Office pup",
     traits: ["corgi", "big-ears", "studio"],
-    appearance: { engine: "photo", src: animalPhoto("biscuit-corgi.png") },
+    appearance: { engine: "photo", src: animalPhoto("biscuit-corgi.webp") },
   },
   mangoTabby: {
     id: "mango-tabby",
@@ -44,7 +44,7 @@ export const animals = {
     species: "cat",
     role: "Product cat",
     traits: ["orange-tabby", "green-eyes", "home"],
-    appearance: { engine: "photo", src: animalPhoto("mango-tabby.png") },
+    appearance: { engine: "photo", src: animalPhoto("mango-tabby.webp") },
   },
   mistShorthair: {
     id: "mist-shorthair",
@@ -55,7 +55,7 @@ export const animals = {
     species: "cat",
     role: "Design critter",
     traits: ["british-shorthair", "blue-gray", "studio"],
-    appearance: { engine: "photo", src: animalPhoto("mist-shorthair.png") },
+    appearance: { engine: "photo", src: animalPhoto("mist-shorthair.webp") },
   },
   tuxedoJack: {
     id: "tuxedo-jack",
@@ -66,7 +66,7 @@ export const animals = {
     species: "cat",
     role: "Office cat",
     traits: ["tuxedo", "yellow-eyes", "park"],
-    appearance: { engine: "photo", src: animalPhoto("tuxedo-jack.png") },
+    appearance: { engine: "photo", src: animalPhoto("tuxedo-jack.webp") },
   },
   bayStar: {
     id: "bay-star",
@@ -77,7 +77,7 @@ export const animals = {
     species: "horse",
     role: "Brand mare",
     traits: ["bay", "white-star", "stable"],
-    appearance: { engine: "photo", src: animalPhoto("bay-star.png") },
+    appearance: { engine: "photo", src: animalPhoto("bay-star.webp") },
   },
   cloudMare: {
     id: "cloud-mare",
@@ -88,7 +88,7 @@ export const animals = {
     species: "horse",
     role: "Pasture lead",
     traits: ["white-gray", "soft-mane", "meadow"],
-    appearance: { engine: "photo", src: animalPhoto("cloud-mare.png") },
+    appearance: { engine: "photo", src: animalPhoto("cloud-mare.webp") },
   },
   onyxStallion: {
     id: "onyx-stallion",
@@ -99,7 +99,7 @@ export const animals = {
     species: "horse",
     role: "Studio horse",
     traits: ["black", "glossy", "studio"],
-    appearance: { engine: "photo", src: animalPhoto("onyx-stallion.png") },
+    appearance: { engine: "photo", src: animalPhoto("onyx-stallion.webp") },
   },
   leafVeiled: {
     id: "leaf-veiled",
@@ -110,7 +110,7 @@ export const animals = {
     species: "chameleon",
     role: "Garden scout",
     traits: ["veiled", "green", "foliage"],
-    appearance: { engine: "photo", src: animalPhoto("leaf-veiled.png") },
+    appearance: { engine: "photo", src: animalPhoto("leaf-veiled.webp") },
   },
   reefPanther: {
     id: "reef-panther",
@@ -121,7 +121,7 @@ export const animals = {
     species: "chameleon",
     role: "Color QA",
     traits: ["panther", "teal-orange", "studio"],
-    appearance: { engine: "photo", src: animalPhoto("reef-panther.png") },
+    appearance: { engine: "photo", src: animalPhoto("reef-panther.webp") },
   },
   sunChameleon: {
     id: "sun-chameleon",
@@ -132,7 +132,7 @@ export const animals = {
     species: "chameleon",
     role: "Habitat mascot",
     traits: ["yellow-green", "curled-tail", "garden"],
-    appearance: { engine: "photo", src: animalPhoto("sun-chameleon.png") },
+    appearance: { engine: "photo", src: animalPhoto("sun-chameleon.webp") },
   },
   azureBetta: {
     id: "azure-betta",
@@ -143,7 +143,7 @@ export const animals = {
     species: "fish",
     role: "Aquarium lead",
     traits: ["betta", "blue-red", "fins"],
-    appearance: { engine: "photo", src: animalPhoto("azure-betta.png") },
+    appearance: { engine: "photo", src: animalPhoto("azure-betta.webp") },
   },
   coinGoldfish: {
     id: "coin-goldfish",
@@ -154,7 +154,7 @@ export const animals = {
     species: "fish",
     role: "Lucky fish",
     traits: ["goldfish", "orange", "round"],
-    appearance: { engine: "photo", src: animalPhoto("coin-goldfish.png") },
+    appearance: { engine: "photo", src: animalPhoto("coin-goldfish.webp") },
   },
   koiFlash: {
     id: "koi-flash",
@@ -165,7 +165,7 @@ export const animals = {
     species: "fish",
     role: "Pond mascot",
     traits: ["koi", "tri-color", "patches"],
-    appearance: { engine: "photo", src: animalPhoto("koi-flash.png") },
+    appearance: { engine: "photo", src: animalPhoto("koi-flash.webp") },
   },
   rioMacaw: {
     id: "rio-macaw",
@@ -176,7 +176,7 @@ export const animals = {
     species: "bird",
     role: "Community bird",
     traits: ["macaw", "scarlet", "branch"],
-    appearance: { engine: "photo", src: animalPhoto("rio-macaw.png") },
+    appearance: { engine: "photo", src: animalPhoto("rio-macaw.webp") },
   },
   pipCanary: {
     id: "pip-canary",
@@ -187,7 +187,7 @@ export const animals = {
     species: "bird",
     role: "Studio songbird",
     traits: ["canary", "yellow", "perched"],
-    appearance: { engine: "photo", src: animalPhoto("pip-canary.png") },
+    appearance: { engine: "photo", src: animalPhoto("pip-canary.webp") },
   },
   lunaBarn: {
     id: "luna-barn",
@@ -198,6 +198,6 @@ export const animals = {
     species: "bird",
     role: "Night docs",
     traits: ["barn-owl", "white-face", "mottled"],
-    appearance: { engine: "photo", src: animalPhoto("luna-barn.png") },
+    appearance: { engine: "photo", src: animalPhoto("luna-barn.webp") },
   },
 } as const satisfies Record<string, TroupeMember>;

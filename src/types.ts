@@ -47,6 +47,13 @@ export type ShaderAppearance = {
   variant: ShaderVariant;
   /** Frozen on the seed when false. Motion is off when the user prefers reduced motion. */
   animated?: boolean;
+  /**
+   * The bot face on this circle: the same eyes, gaze and feelings.
+   * Off unless set. The fill stays the shader.
+   */
+  face?: boolean;
+  /** Used when `face` is on. Same vocabulary as the bots. */
+  feeling?: BotFeeling;
 };
 
 export type BotAppearance = {
@@ -68,7 +75,7 @@ export type FaunaAppearance = {
 export type PhotoAppearance = {
   engine: "photo";
   /**
-   * Catalog key (`people/….png` / `animals/….png`) or absolute URL.
+   * Catalog key (`people/….webp` / `animals/….webp`) or absolute URL.
    * Browser URLs are built with `resolvePhotoSrc` / `setAssetBase`.
    */
   src: string;
